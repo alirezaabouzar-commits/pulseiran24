@@ -1,4 +1,4 @@
-/* build: v111 — ترجمهٔ بخش آلمان ماندگار شد: نقشهٔ ترجمه در KV (یک کلید، برای همهٔ سرورها) به‌جای کش جداگانهٔ هر سرور + دستهٔ ناموفق دیگر ترجمه را قفل نمی‌کند + پوشش زندهٔ آزمایشی پنهان شد | v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
+/* build: v112 — ترجمهٔ بخش آلمان: مدلی که سهمیه‌اش تمام شده ۳ ساعت کنار می‌رود و مدل بعدی (تا Flash-Lite) امتحان می‌شود | v111 — ترجمهٔ بخش آلمان ماندگار شد: نقشهٔ ترجمه در KV (یک کلید، برای همهٔ سرورها) به‌جای کش جداگانهٔ هر سرور + دستهٔ ناموفق دیگر ترجمه را قفل نمی‌کند + پوشش زندهٔ آزمایشی پنهان شد | v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
 /* ============================================================
    Pulse Iran 24 — Cloudflare Pages Worker
    جایگزین کامل Netlify Functions:
@@ -6943,7 +6943,7 @@ const DE_FEEDS = [
 ];
 const DE_PER_FEED = 10;
 const DE_TR_DAILY_CAP = 80;
-const DE_TR_BATCH = 10;
+const DE_TR_BATCH = 20; /* سهمیهٔ رایگان بر اساس تعداد درخواست است، پس دستهٔ بزرگ‌تر به‌صرفه‌تر است */
 const DE_TR_KEEP = 400; /* حداکثر ترجمهٔ نگه‌داشته‌شده در KV */
 const DE_REGION_FA = { de: "آلمان", hessen: "هسن", hanau: "هانائو" };
 const DE_TAGS = [["#هانائو", "hanau"], ["#هسن", "hessen"], ["#آلمان", "de"]];
@@ -7081,6 +7081,20 @@ async function deTrLoad(env) {
   } catch (e) { return null; }
 }
 
+/* تا ۳ مدل Flash و بعد ۲ مدل Flash-Lite، بدون آن‌هایی که سهمیه‌شان تازه تمام شده */
+async function deTrModels(env) {
+  let ids = null;
+  try { ids = JSON.parse(await edgeGet("deTrModels") || "null"); } catch (e) {}
+  if (!Array.isArray(ids) || !ids.length) {
+    const l = await aiListModels(env);
+    if (!l.ok) return [];
+    ids = [...l.models.filter(m => m.rank === 0).slice(0, 3), ...l.models.filter(m => m.rank === 1).slice(0, 2)].map(m => m.id);
+    if (ids.length) await edgePut("deTrModels", JSON.stringify(ids), 21600);
+  }
+  const out = await Promise.all(ids.map(id => edgeGet("deTrOut:" + id)));
+  return ids.filter((id, i) => !out[i]);
+}
+
 /* ترجمهٔ یک دسته از متن‌های تازه و ذخیره در KV */
 async function deTranslate(env, texts) {
   if (!env || !env.GEMINI_API_KEY) return false;
@@ -7104,14 +7118,14 @@ async function deTranslate(env, texts) {
   else todo = todo.slice(0, DE_TR_BATCH);
   await edgePut(capKey, String(tries + 1), 90000);
 
-  const models = await artTrModels(env);
-  if (!models.length) { await note({ err: "no models" }); return false; }
+  const models = await deTrModels(env);
+  if (!models.length) { await note({ err: "no models (list failed or all out of quota)" }); return false; }
   const t0 = Date.now();
-  let err = "";
+  let err = "", badText = false;
   for (const model of models) {
     const left = 25000 - (Date.now() - t0); /* کار پس‌زمینه در Cloudflare حدود ۳۰ ثانیه فرصت دارد */
     if (left < 4000) break;
-    const res = await deTrCall(env, model, todo, Math.min(left, 15000));
+    const res = await deTrCall(env, model, todo, Math.min(left, 18000));
     if (res.out) {
       todo.forEach((t, i) => { st.map[deKey(t)] = res.out[i]; });
       const keys = Object.keys(st.map);
@@ -7129,9 +7143,11 @@ async function deTranslate(env, texts) {
       await note({ ok: todo.length, model });
       return true;
     }
-    err += model + ": " + res.err + "; ";
+    if (/^http 429/.test(res.err)) await edgePut("deTrOut:" + model, "1", 10800);
+    if (/^(no candidate|bad array)/.test(res.err)) badText = true;
+    err += model + ": " + res.err.slice(0, 90) + "; ";
   }
-  await edgePut("deTrFail", "1", 900);
+  if (badText) await edgePut("deTrFail", "1", 900);
   await note({ err });
   return false;
 }
