@@ -1,4 +1,4 @@
-/* build: v112 — ترجمهٔ بخش آلمان: مدلی که سهمیه‌اش تمام شده ۳ ساعت کنار می‌رود و مدل بعدی (تا Flash-Lite) امتحان می‌شود | v111 — ترجمهٔ بخش آلمان ماندگار شد: نقشهٔ ترجمه در KV (یک کلید، برای همهٔ سرورها) به‌جای کش جداگانهٔ هر سرور + دستهٔ ناموفق دیگر ترجمه را قفل نمی‌کند + پوشش زندهٔ آزمایشی پنهان شد | v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
+/* build: v113 — ترجمهٔ خراب (حرف لاتین وسط کلمهٔ فارسی) رد و دوباره ترجمه می‌شود | v112 — ترجمهٔ بخش آلمان: مدلی که سهمیه‌اش تمام شده ۳ ساعت کنار می‌رود و مدل بعدی (تا Flash-Lite) امتحان می‌شود | v111 — ترجمهٔ بخش آلمان ماندگار شد: نقشهٔ ترجمه در KV (یک کلید، برای همهٔ سرورها) به‌جای کش جداگانهٔ هر سرور + دستهٔ ناموفق دیگر ترجمه را قفل نمی‌کند + پوشش زندهٔ آزمایشی پنهان شد | v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
 /* ============================================================
    Pulse Iran 24 — Cloudflare Pages Worker
    جایگزین کامل Netlify Functions:
@@ -7072,12 +7072,17 @@ async function deTrCall(env, model, texts, ms) {
   } catch (e) { return { err: "exception " + String(e && e.name || e) }; } finally { clearTimeout(timer); }
 }
 
+/* حرف کوچک لاتین چسبیده به حرف فارسی = ترجمهٔ خراب، مثل «خوانdند» */
+const DE_TR_BROKEN = /[\u0620-\u06D3][a-z]|[a-z][\u0620-\u06D3]/;
+
 /* نقشهٔ ترجمه: { day, n, map } در KV. null یعنی خواندن ناموفق بود (پس چیزی رویش ننویس) */
 async function deTrLoad(env) {
   if (!env || !env.PULSE_STATS) return null;
   try {
     const j = JSON.parse(await env.PULSE_STATS.get("deTrMap") || "{}") || {};
-    return { day: j.day || "", n: j.n || 0, map: j.map || {} };
+    const map = j.map || {};
+    for (const k of Object.keys(map)) if (DE_TR_BROKEN.test(map[k])) delete map[k];
+    return { day: j.day || "", n: j.n || 0, map };
   } catch (e) { return null; }
 }
 
@@ -7127,7 +7132,7 @@ async function deTranslate(env, texts) {
     if (left < 4000) break;
     const res = await deTrCall(env, model, todo, Math.min(left, 18000));
     if (res.out) {
-      todo.forEach((t, i) => { st.map[deKey(t)] = res.out[i]; });
+      todo.forEach((t, i) => { if (!DE_TR_BROKEN.test(res.out[i])) st.map[deKey(t)] = res.out[i]; });
       const keys = Object.keys(st.map);
       if (keys.length > DE_TR_KEEP) {
         const live = new Set(texts.map(deKey));
