@@ -1,4 +1,4 @@
-/* build: v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
+/* build: v111 — ترجمهٔ بخش آلمان ماندگار شد: نقشهٔ ترجمه در KV (یک کلید، برای همهٔ سرورها) به‌جای کش جداگانهٔ هر سرور + دستهٔ ناموفق دیگر ترجمه را قفل نمی‌کند + پوشش زندهٔ آزمایشی پنهان شد | v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
 /* ============================================================
    Pulse Iran 24 — Cloudflare Pages Worker
    جایگزین کامل Netlify Functions:
@@ -5523,6 +5523,7 @@ function aiPanelPage() {
    ========================================================================== */
 
 const LB_KEY_INDEX   = "live_index";
+const LB_HIDDEN      = ["test-1"]; /* v111: پوشش‌های آزمایشی که نباید دیده شوند */
 const LB_MAX_ENTRIES = 300;
 const LB_MAX_BLOGS   = 30;
 const LB_EDGE_TTL    = 20;
@@ -5683,7 +5684,7 @@ async function lbWrite(env, key, obj) {
 
 async function lbIndex(env) {
   const idx = await lbRead(env, LB_KEY_INDEX);
-  return Array.isArray(idx) ? idx : [];
+  return Array.isArray(idx) ? idx.filter(b => LB_HIDDEN.indexOf(b.id) < 0) : [];
 }
 
 async function lbIndexUpsert(env, meta) {
@@ -6021,7 +6022,7 @@ async function lbPage(request, env, url) {
   if (path === "/live") return lbListPage(env);
 
   const id = lbSlug(decodeURIComponent(path.slice("/live/".length)));
-  const blog = await lbRead(env, "live:" + id);
+  const blog = LB_HIDDEN.indexOf(id) >= 0 ? null : await lbRead(env, "live:" + id);
   if (!blog) {
     const inner = '<div class="lb-wrap"><p class="lb-empty">این پوشش زنده یافت نشد.' +
       '<br><a href="/live">فهرست پوشش‌های زنده</a></p></div>';
@@ -6933,7 +6934,7 @@ function axHandleDiag(env) {
    /api/de-news  : تیترهای خودکار (ترجمهٔ ماشینی آلمانی→فارسی با Gemini) + پست‌های دستی
    /almaan       : صفحهٔ اختصاصی؛ /almaan?embed=1 نسخهٔ جمع‌وجور برای صفحهٔ اول
    پست دستی: در /admin متن را با #آلمان یا #هسن یا #هانائو شروع کنید.
-   هیچ نوشتنی در KV انجام نمی‌شود؛ همهٔ کش‌ها در کش لبه‌اند.
+   v111: نقشهٔ ترجمه در یک کلید KV (deTrMap) می‌ماند؛ هر دستهٔ موفق ۱ نوشتن، حداکثر DE_TR_DAILY_CAP در روز.
    ============================================================ */
 const DE_FEEDS = [
   { r: "de",    s: "Tagesschau",  url: "https://www.tagesschau.de/index~rss2.xml" },
@@ -6942,7 +6943,8 @@ const DE_FEEDS = [
 ];
 const DE_PER_FEED = 10;
 const DE_TR_DAILY_CAP = 80;
-const DE_TR_BATCH = 15;
+const DE_TR_BATCH = 10;
+const DE_TR_KEEP = 400; /* حداکثر ترجمهٔ نگه‌داشته‌شده در KV */
 const DE_REGION_FA = { de: "آلمان", hessen: "هسن", hanau: "هانائو" };
 const DE_TAGS = [["#هانائو", "hanau"], ["#هسن", "hessen"], ["#آلمان", "de"]];
 
@@ -7026,13 +7028,16 @@ function deKey(s) {
   return (h >>> 0).toString(36) + s.length.toString(36);
 }
 
-async function deTrCall(env, model, texts) {
+async function deTrCall(env, model, texts, ms) {
   const sys = "You translate German news headlines and teasers into Persian (Farsi) for an Iranian diaspora audience in Germany. " +
     "Translate faithfully in a neutral news-agency style. Keep names, numbers, dates and attributions exactly; do not add, omit or comment. " +
     "Write German place and person names in common Persian spelling. " +
     "Return ONLY a JSON array of strings with exactly the same number of items, in the same order, as the input array.";
+  const gen = { temperature: 0.2, maxOutputTokens: 8192, responseMimeType: "application/json" };
+  /* فکر کردن طولانی مدل‌های ۳ به بعد از مهلت ۳۰ ثانیه‌ای کار پس‌زمینه بیرون می‌زند */
+  if (/^gemini-[3-9]/i.test(model)) gen.thinkingConfig = { thinkingLevel: "low" };
   const ctl = new AbortController();
-  const timer = setTimeout(() => ctl.abort(), 25000);
+  const timer = setTimeout(() => ctl.abort(), ms);
   try {
     const r = await fetch(AI_GEMINI_BASE + "/models/" + encodeURIComponent(model) + ":generateContent", {
       method: "POST", signal: ctl.signal,
@@ -7040,7 +7045,10 @@ async function deTrCall(env, model, texts) {
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: sys }] },
         contents: [{ role: "user", parts: [{ text: JSON.stringify(texts) }] }],
-        generationConfig: { temperature: 0.2, maxOutputTokens: 8192, responseMimeType: "application/json" }
+        /* مثل artTrCall: خبر عادی پلیس و حادثه نباید در فیلتر گیر کند */
+        safetySettings: ["HARM_CATEGORY_HARASSMENT", "HARM_CATEGORY_HATE_SPEECH", "HARM_CATEGORY_SEXUALLY_EXPLICIT", "HARM_CATEGORY_DANGEROUS_CONTENT"]
+          .map(c => ({ category: c, threshold: "BLOCK_NONE" })),
+        generationConfig: gen
       })
     });
     if (!r.ok) {
@@ -7064,31 +7072,67 @@ async function deTrCall(env, model, texts) {
   } catch (e) { return { err: "exception " + String(e && e.name || e) }; } finally { clearTimeout(timer); }
 }
 
-/* ترجمهٔ متن‌های تازه؛ نقشهٔ ترجمه یک روز در کش لبه می‌ماند */
-async function deTranslate(env, texts, map) {
+/* نقشهٔ ترجمه: { day, n, map } در KV. null یعنی خواندن ناموفق بود (پس چیزی رویش ننویس) */
+async function deTrLoad(env) {
+  if (!env || !env.PULSE_STATS) return null;
+  try {
+    const j = JSON.parse(await env.PULSE_STATS.get("deTrMap") || "{}") || {};
+    return { day: j.day || "", n: j.n || 0, map: j.map || {} };
+  } catch (e) { return null; }
+}
+
+/* ترجمهٔ یک دسته از متن‌های تازه و ذخیره در KV */
+async function deTranslate(env, texts) {
   if (!env || !env.GEMINI_API_KEY) return false;
-  const todo = [...new Set(texts.filter(t => t && !map[deKey(t)]))].slice(0, DE_TR_BATCH);
-  if (!todo.length) return false;
   if (await edgeGet("deTrLock")) return false;
-  await edgePut("deTrLock", "1", 90);
-  const capKey = "deTrCount:" + new Date().toISOString().slice(0, 10);
-  const used = parseInt(await edgeGet(capKey) || "0", 10) || 0;
-  if (used >= DE_TR_DAILY_CAP) return false;
-  await edgePut(capKey, String(used + 1), 90000);
+  await edgePut("deTrLock", "1", 60);
+  const note = o => edgePut("deTrLast", JSON.stringify({ at: new Date().toISOString(), ...o }), 86400);
+
+  const st = await deTrLoad(env);
+  if (!st) { await note({ err: "kv read" }); return false; }
+  const day = new Date().toISOString().slice(0, 10);
+  if (st.day !== day) { st.day = day; st.n = 0; }
+  const capKey = "deTrCount:" + day;
+  const tries = parseInt(await edgeGet(capKey) || "0", 10) || 0;
+  if (st.n >= DE_TR_DAILY_CAP || tries >= DE_TR_DAILY_CAP) return false;
+
+  let todo = [...new Set(texts.filter(t => t && !st.map[deKey(t)]))];
+  if (!todo.length) return false;
+  /* بعد از شکست، چند متن تصادفی: یک خبرِ مشکل‌دار نباید بقیه را نگه دارد */
+  const failed = !!(await edgeGet("deTrFail"));
+  if (failed) todo = todo.map(t => [Math.random(), t]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 4);
+  else todo = todo.slice(0, DE_TR_BATCH);
+  await edgePut(capKey, String(tries + 1), 90000);
+
   const models = await artTrModels(env);
-  if (!models.length) { await edgePut("deTrLast", JSON.stringify({ at: new Date().toISOString(), err: "no models" }), 86400); return false; }
+  if (!models.length) { await note({ err: "no models" }); return false; }
+  const t0 = Date.now();
   let err = "";
-  for (const model of models.slice(0, 2)) {
-    const res = await deTrCall(env, model, todo);
+  for (const model of models) {
+    const left = 25000 - (Date.now() - t0); /* کار پس‌زمینه در Cloudflare حدود ۳۰ ثانیه فرصت دارد */
+    if (left < 4000) break;
+    const res = await deTrCall(env, model, todo, Math.min(left, 15000));
     if (res.out) {
-      todo.forEach((t, i) => { map[deKey(t)] = res.out[i]; });
-      await edgePut("deTrMap", JSON.stringify(map), 86400);
-      await edgePut("deTrLast", JSON.stringify({ at: new Date().toISOString(), ok: todo.length, model }), 86400);
+      todo.forEach((t, i) => { st.map[deKey(t)] = res.out[i]; });
+      const keys = Object.keys(st.map);
+      if (keys.length > DE_TR_KEEP) {
+        const live = new Set(texts.map(deKey));
+        for (const k of keys) {
+          if (Object.keys(st.map).length <= DE_TR_KEEP) break;
+          if (!live.has(k)) delete st.map[k];
+        }
+      }
+      st.n++;
+      try { await env.PULSE_STATS.put("deTrMap", JSON.stringify(st)); }
+      catch (e) { await note({ err: "kv write" }); return false; }
+      if (failed) await edgePut("deTrFail", "", 1);
+      await note({ ok: todo.length, model });
       return true;
     }
     err += model + ": " + res.err + "; ";
   }
-  await edgePut("deTrLast", JSON.stringify({ at: new Date().toISOString(), err }), 86400);
+  await edgePut("deTrFail", "1", 900);
+  await note({ err });
   return false;
 }
 
@@ -7112,19 +7156,18 @@ function deManualFromPosts(posts) {
 }
 
 async function deBuild(env, ctx) {
-  const hit = await edgeGet("deNews:v1");
+  const hit = await edgeGet("deNews:v2");
   if (hit) { try { return JSON.parse(hit); } catch (e) {} }
 
   const [{ items, status }, posts] = await Promise.all([deFetchFeeds(), getManualPosts(env).catch(() => [])]);
-  let map = {};
-  try { map = JSON.parse(await edgeGet("deTrMap") || "{}") || {}; } catch (e) { map = {}; }
+  const map = ((await deTrLoad(env)) || { map: {} }).map;
 
   const texts = [];
   for (const it of items) texts.push(it.t);
   for (const it of items) if (it.d) texts.push(it.d);
   const missing = texts.some(t => !map[deKey(t)]);
   /* ترجمه پس‌زمینه انجام می‌شود تا صفحه منتظر نماند؛ تا آن موقع متن آلمانی نشان داده می‌شود */
-  if (missing && ctx && ctx.waitUntil) ctx.waitUntil(deTranslate(env, texts, map));
+  if (missing && ctx && ctx.waitUntil) ctx.waitUntil(deTranslate(env, texts));
 
   const auto = items.map(it => {
     const ft = map[deKey(it.t)], fd = it.d ? map[deKey(it.d)] : "";
@@ -7134,7 +7177,7 @@ async function deBuild(env, ctx) {
   auto.sort((a, b) => String(b.p || "").localeCompare(String(a.p || "")));
   const data = { ok: true, updated: new Date().toISOString(), status, manual: deManualFromPosts(posts), items: auto };
   /* اگر هنوز ترجمه کامل نیست کش کوتاه، وگرنه ۲۰ دقیقه */
-  await edgePut("deNews:v1", JSON.stringify(data), missing ? 120 : 1200, ctx);
+  await edgePut("deNews:v2", JSON.stringify(data), missing ? 120 : 1200, ctx);
   return data;
 }
 
@@ -7143,12 +7186,11 @@ async function handleDeNews(url, env, ctx) {
   if (url.searchParams.get("trtest") === "1") {
     const t0 = Date.now();
     const { items } = await deFetchFeeds();
-    let map = {};
-    try { map = JSON.parse(await edgeGet("deTrMap") || "{}") || {}; } catch (e) {}
     const texts = items.map(i => i.t);
     const lock = await edgeGet("deTrLock");
     const cap = await edgeGet("deTrCount:" + new Date().toISOString().slice(0, 10));
-    const ran = await deTranslate(env, texts, map);
+    const ran = await deTranslate(env, texts);
+    const map = ((await deTrLoad(env)) || { map: {} }).map;
     let last = null;
     try { last = JSON.parse(await edgeGet("deTrLast") || "null"); } catch (e) {}
     return new Response(JSON.stringify({ ran, ms: Date.now() - t0, lockBefore: !!lock, capBefore: cap, mapSize: Object.keys(map).length, last }), { headers: JSON_HEADERS });
