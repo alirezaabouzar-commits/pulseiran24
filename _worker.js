@@ -1,4 +1,4 @@
-/* build: v113 — ترجمهٔ خراب (حرف لاتین وسط کلمهٔ فارسی) رد و دوباره ترجمه می‌شود | v112 — ترجمهٔ بخش آلمان: مدلی که سهمیه‌اش تمام شده ۳ ساعت کنار می‌رود و مدل بعدی (تا Flash-Lite) امتحان می‌شود | v111 — ترجمهٔ بخش آلمان ماندگار شد: نقشهٔ ترجمه در KV (یک کلید، برای همهٔ سرورها) به‌جای کش جداگانهٔ هر سرور + دستهٔ ناموفق دیگر ترجمه را قفل نمی‌کند + پوشش زندهٔ آزمایشی پنهان شد | v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
+/* build: v114 — ویدیوی /assets/video با پشتیبانی Range (پخش در آیفون) + /january2027 در sitemap | v113 — ترجمهٔ خراب (حرف لاتین وسط کلمهٔ فارسی) رد و دوباره ترجمه می‌شود | v112 — ترجمهٔ بخش آلمان: مدلی که سهمیه‌اش تمام شده ۳ ساعت کنار می‌رود و مدل بعدی (تا Flash-Lite) امتحان می‌شود | v111 — ترجمهٔ بخش آلمان ماندگار شد: نقشهٔ ترجمه در KV (یک کلید، برای همهٔ سرورها) به‌جای کش جداگانهٔ هر سرور + دستهٔ ناموفق دیگر ترجمه را قفل نمی‌کند + پوشش زندهٔ آزمایشی پنهان شد | v110 — اخبار آلمان، هسن و هانائو: /almaan و /api/de-news (تیتر خودکار با ترجمهٔ Gemini در پس‌زمینه + پست دستی با #آلمان/#هسن/#هانائو)، بدون نوشتن در KV | v109 — پوشش زنده: ویدیو و عکس در هر بند (پست تلگرام، یوتیوب/شورتز، فایل mp4/webm، عکس) + اسکیمای VideoObject برای یوتیوب | v108 — سئو: /tgimg دوباره برای گوگل باز (عکس خبر در Discover/Top Stories/Images) + بدون noindex روی عکس سالم + خطای شبکه ۴۰۴ به‌جای 502 | v107 — رفع نمایش &rlm; خام در تیتر: decodeNamed بعد از &amp; اجرا می‌شود + اصلاح متن‌های قدیمی KV هنگام نمایش | v106 — سئو: robots.txt مسیرهای فنی را می‌بندد + noindex روی /tgimg و /tgvid + پاک‌سازی خودکار خبرهای حذف‌شده‌ی تلگرام از article_index (رفع ۴۰۴ در sitemap) | v105 — ADMIN_TOKEN/SCAN_KEY با trim مقایسه می‌شوند (خط‌جدید ناخواسته هنگام کپی از Terminal) + /api/ax/diag بدون افشای مقدار | v104 — میز هشدار AI: اسکن خودکار فیدها، سنجش پوشش چندمنبعی، پیش‌نویس فارسی و تأیید با دکمه در تلگرام (/api/ax/*، /ax-edit) | v103 — پوشش زنده: /live، /live/{id}، /live-admin، /api/live با اسکیمای LiveBlogPosting؛ هر بند ۱ نوشتن در KV، خواندن از Edge Cache | v102 — ترجمهٔ صفحهٔ خبر en/de با Gemini در پس‌زمینه (گوگل رایگان Cloudflare را با 429 رد می‌کند)، سقف روزانه، کش دائمی KV | v101 — صفحه خبر en/de: ترجمه‌ی ناموفق دیگر در KV نمی‌ماند + ترجمه‌ی جایگزین در مرورگر + /api/tr-test + /tgimg و /tgvid: فایل منقضی تلگرام 404 + noindex به‌جای 400 | v100 — لینک خبرها در /en و /de به نسخه ترجمه‌شده /en/news/{id} و /de/news/{id}؛ عنوان و توضیح صفحه اصلی /en و /de | v99 — اتاق خبر هوشمند: بازنویسی فارسی خبر رسانه‌های مجاز با Gemini (پنل /ai-newsroom) | v97 — فرم تماس: تلگرام + Resend به‌جای Web3Forms | v96 — هدرهای امنیتی سراسری + سخت‌سازی پروکسی تلگرام | v95 — فرم نظر موقتاً غیرفعال (تا انتشار Impressum/Datenschutz) | v94 — /api/worldcup: گل به خودی به تیم درست، نوار بالای کارت هیچ‌وقت خالی نمی‌ماند */
 /* ============================================================
    Pulse Iran 24 — Cloudflare Pages Worker
    جایگزین کامل Netlify Functions:
@@ -250,7 +250,30 @@ async function route(request, env, ctx) {
     if (path === "/api/de-news") return handleDeNews(url, env, ctx);
     if (path === "/almaan" || path === "/almaan/") return handleAlmaanPage(url, env, ctx);
 
+    /* v114 — ویدیوی میزبانی‌شده: سافاری آیفون بدون پاسخ 206 پخش نمی‌کند */
+    if (path.startsWith("/assets/video/") && path.endsWith(".mp4")) return serveVideo(request, env);
+
     return env.ASSETS.fetch(request);
+}
+
+/* v114 — اگر ASSETS خودش Range را پاسخ ندهد (200 کامل)، برش 206 این‌جا ساخته می‌شود */
+async function serveVideo(request, env) {
+  const res = await env.ASSETS.fetch(request);
+  if (request.method !== "GET" || res.status !== 200) return res;
+  const headers = new Headers(res.headers);
+  headers.set("Accept-Ranges", "bytes");
+  const m = (request.headers.get("Range") || "").match(/^bytes=(\d*)-(\d*)$/);
+  if (!m || (!m[1] && !m[2])) return new Response(res.body, { status: 200, headers });
+  const buf = await res.arrayBuffer();
+  const size = buf.byteLength;
+  let start = m[1] ? parseInt(m[1], 10) : Math.max(0, size - parseInt(m[2], 10));
+  let end = m[1] && m[2] ? Math.min(parseInt(m[2], 10), size - 1) : size - 1;
+  if (start >= size || start > end) {
+    return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${size}` } });
+  }
+  headers.set("Content-Range", `bytes ${start}-${end}/${size}`);
+  headers.set("Content-Length", String(end - start + 1));
+  return new Response(buf.slice(start, end + 1), { status: 206, headers });
 }
 
 /* ---------- جام جهانی ۲۰۲۶: نتایج زنده (ESPN) ----------
@@ -2540,6 +2563,7 @@ async function handleSitemap(url, env) {
     urls.push(`  <url><loc>${SITE_ORIGIN}/${p}</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>`);
   }
   urls.push(`  <url><loc>${SITE_ORIGIN}/almaan</loc><changefreq>hourly</changefreq><priority>0.7</priority></url>`); /* v110 */
+  urls.push(`  <url><loc>${SITE_ORIGIN}/january2027</loc><changefreq>daily</changefreq><priority>0.8</priority></url>`); /* v114 */
   for (const u of await tahlilSitemapUrlsI18n(env)) urls.push(u);
   try { for (const u of await lbSitemapUrls(env)) urls.push("  " + u); } catch (e) {} /* v103 */
   for (const it of index.slice(0, 2000)) {

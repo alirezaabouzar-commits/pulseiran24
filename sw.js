@@ -61,6 +61,7 @@ self.addEventListener("fetch", (event) => {
     url.pathname.startsWith("/api/") ||
     url.pathname === "/tgimg" ||
     url.pathname === "/tgvid" ||
+    url.pathname.startsWith("/assets/video/") || /* ویدیو با Range پخش می‌شود؛ از کش نیاید */
     url.pathname === "/news" ||
     url.pathname.startsWith("/news/") ||
     /* v3: صفحه‌های تحلیل هم مثل خبر، ساخته‌ی ورکرند و نباید از کش بیایند */
