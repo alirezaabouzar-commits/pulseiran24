@@ -1,0 +1,44 @@
+{
+  "hormuz-satellite": {
+    "photo": "/assets/archive/hormuz-satellite.jpg",
+    "caption_fa": "تصویر ماهواره‌ای تنگهٔ هرمز، ۲۰۲۰",
+    "credit": "NASA MODIS / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg",
+    "changes": "cropped, resized, caption strip added"
+  },
+  "baghdad-us-embassy": {
+    "photo": "/assets/archive/baghdad-us-embassy.jpg",
+    "caption_fa": "سفارت آمریکا در بغداد، ۲۰۱۴",
+    "credit": "U.S. State Dept. / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:U.S._Embassy_in_Baghdad%2C_Iraq.png",
+    "changes": "cropped, resized, caption strip added"
+  },
+  "baghdad-green-zone": {
+    "photo": "/assets/archive/baghdad-green-zone.jpg",
+    "caption_fa": "منطقهٔ سبز بغداد، ۲۰۰۸",
+    "credit": "Robert Smith / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Baghdad_Green_Zone.jpg",
+    "changes": "cropped, resized, caption strip added"
+  },
+  "riyadh": {
+    "photo": "/assets/archive/riyadh.jpg",
+    "caption_fa": "شهر ریاض، ۲۰۰۹",
+    "credit": "mo-- / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_New.jpg",
+    "changes": "cropped, resized, caption strip added"
+  },
+  "tehran": {
+    "photo": "/assets/archive/tehran.jpg",
+    "caption_fa": "شهر تهران، ۲۰۰۷",
+    "credit": "Amir1140 / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tehran_skyline_may_2007.jpg",
+    "changes": "cropped, resized, caption strip added"
+  },
+  "mashhad": {
+    "photo": "/assets/archive/mashhad.jpg",
+    "caption_fa": "شهر مشهد، ۲۰۱۱",
+    "credit": "Farnaz Ghandi / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mashhad_city.jpg",
+    "changes": "cropped, resized, caption strip added"
+  }
+}
